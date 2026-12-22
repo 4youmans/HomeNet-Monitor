@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#aaaaaa"/><stop offset="1" stop-color="#777777"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="46%" cy="40%" r="75%">
+      <stop stop-color="#0d0d0d"/><stop offset="1" stop-color="#000000"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="496" height="496" rx="96"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="96" fill="url(#bg)"/>
+  <g stroke="url(#edge)" stroke-width="8" stroke-linecap="round" opacity=".7" clip-path="url(#tile)">
+    <path d="M30 78l65 49 M28 135l42 18 M31 433l70-48 M44 484l63-64 M481 81l-64 47 M483 137l-43 18 M481 433l-69-48 M468 484l-62-64"/>
+    <path d="M30 108q19 15 34 31 M32 457q20-10 41-29 M482 108q-19 15-34 31 M480 457q-20-10-41-29"/>
+  </g>
+  <g transform="translate(0 -57)">
+  <g stroke="url(#edge)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M147 308l-16-48 M365 308l16-48"/>
+    <rect x="105" y="307" width="302" height="98" rx="25" fill="#0d0d0d"/>
+  </g>
+  <g fill="#aaaaaa">
+    <circle cx="151" cy="357" r="10"/><circle cx="185" cy="357" r="10"/><circle cx="219" cy="357" r="10"/>
+  </g>
+  <path d="M303 350h65m-65 18h65" stroke="#777777" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

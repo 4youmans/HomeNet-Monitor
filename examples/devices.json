@@ -1,0 +1,38 @@
+[
+  {
+    "ip": "192.0.2.1",
+    "mac": "02:00:00:00:00:01",
+    "vendor": "Example",
+    "hostname": "home-router",
+    "type": "router",
+    "first_seen": "2026-01-10T09:00:00Z",
+    "last_seen": "2026-01-10T12:00:00Z"
+  },
+  {
+    "ip": "192.0.2.10",
+    "mac": "02:00:00:00:00:10",
+    "vendor": "Example",
+    "hostname": "work-laptop",
+    "type": "laptop",
+    "first_seen": "2026-01-10T09:10:00Z",
+    "last_seen": "2026-01-10T12:00:00Z"
+  },
+  {
+    "ip": "192.0.2.20",
+    "mac": "02:00:00:00:00:20",
+    "vendor": "",
+    "hostname": "phone",
+    "type": "phone",
+    "first_seen": "2026-01-10T10:00:00Z",
+    "last_seen": "2026-01-10T12:00:00Z"
+  },
+  {
+    "ip": "192.0.2.30",
+    "mac": "02:00:00:00:00:30",
+    "vendor": null,
+    "hostname": "room-sensor",
+    "type": "iot",
+    "first_seen": "2026-01-10T10:30:00Z",
+    "last_seen": "2026-01-10T12:00:00Z"
+  }
+]
